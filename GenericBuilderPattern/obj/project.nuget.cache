@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "7K4m/3xE5hM=",
+  "success": true,
+  "projectFilePath": "/Users/Shared/Projects/DotNetEssentials/GenericBuilderPattern/GenericBuilderPattern.csproj",
+  "expectedPackageFiles": [
+    "/Users/manikandan/.nuget/packages/microsoft.netcore.app.ref/9.0.5/microsoft.netcore.app.ref.9.0.5.nupkg.sha512",
+    "/Users/manikandan/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.5/microsoft.aspnetcore.app.ref.9.0.5.nupkg.sha512",
+    "/Users/manikandan/.nuget/packages/microsoft.netcore.app.host.osx-arm64/9.0.5/microsoft.netcore.app.host.osx-arm64.9.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

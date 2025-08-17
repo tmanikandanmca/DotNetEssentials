@@ -1,0 +1,14 @@
+/Users/Shared/Projects/DotNetEssentials/BuilderDesignPattern/bin/Debug/net9.0/BuilderDesignPattern
+/Users/Shared/Projects/DotNetEssentials/BuilderDesignPattern/bin/Debug/net9.0/BuilderDesignPattern.deps.json
+/Users/Shared/Projects/DotNetEssentials/BuilderDesignPattern/bin/Debug/net9.0/BuilderDesignPattern.runtimeconfig.json
+/Users/Shared/Projects/DotNetEssentials/BuilderDesignPattern/bin/Debug/net9.0/BuilderDesignPattern.dll
+/Users/Shared/Projects/DotNetEssentials/BuilderDesignPattern/bin/Debug/net9.0/BuilderDesignPattern.pdb
+/Users/Shared/Projects/DotNetEssentials/BuilderDesignPattern/obj/Debug/net9.0/BuilderDesignPattern.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Shared/Projects/DotNetEssentials/BuilderDesignPattern/obj/Debug/net9.0/BuilderDesignPattern.AssemblyInfoInputs.cache
+/Users/Shared/Projects/DotNetEssentials/BuilderDesignPattern/obj/Debug/net9.0/BuilderDesignPattern.AssemblyInfo.cs
+/Users/Shared/Projects/DotNetEssentials/BuilderDesignPattern/obj/Debug/net9.0/BuilderDesignPattern.csproj.CoreCompileInputs.cache
+/Users/Shared/Projects/DotNetEssentials/BuilderDesignPattern/obj/Debug/net9.0/BuilderDesignPattern.dll
+/Users/Shared/Projects/DotNetEssentials/BuilderDesignPattern/obj/Debug/net9.0/refint/BuilderDesignPattern.dll
+/Users/Shared/Projects/DotNetEssentials/BuilderDesignPattern/obj/Debug/net9.0/BuilderDesignPattern.pdb
+/Users/Shared/Projects/DotNetEssentials/BuilderDesignPattern/obj/Debug/net9.0/BuilderDesignPattern.genruntimeconfig.cache
+/Users/Shared/Projects/DotNetEssentials/BuilderDesignPattern/obj/Debug/net9.0/ref/BuilderDesignPattern.dll
