@@ -2,13 +2,21 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DesignPattern", "DesignPattern", "{1632BAA4-DD2F-452E-ABCC-3C0D58B3AD64}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuilderDesignPattern", "BuilderDesignPattern\BuilderDesignPattern.csproj", "{E3BBF30E-31C5-494A-9D74-A8D5A5E574AC}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ch_1_BuilderDesignPattern", "Ch_1_BuilderDesignPattern\Ch_1_BuilderDesignPattern.csproj", "{E3BBF30E-31C5-494A-9D74-A8D5A5E574AC}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BuilderDesignPattern", "BuilderDesignPattern", "{D2433AA2-12DE-4495-A293-0B5C215E68DA}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluentBuilderPattern", "FluentBuilderPattern\FluentBuilderPattern.csproj", "{3B8C3A21-A5A7-408F-9515-353C74CE6B38}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ch_2_FluentBuilderPattern", "Ch_2_FluentBuilderPattern\Ch_2_FluentBuilderPattern.csproj", "{3B8C3A21-A5A7-408F-9515-353C74CE6B38}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GenericBuilderPattern", "GenericBuilderPattern\GenericBuilderPattern.csproj", "{5657B040-751E-4DE6-BE7A-BF099CB33DC6}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ch_3_GenericBuilderPattern", "Ch_3_GenericBuilderPattern\Ch_3_GenericBuilderPattern.csproj", "{5657B040-751E-4DE6-BE7A-BF099CB33DC6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "PrototypeDesignPattern", "PrototypeDesignPattern", "{AF99AB08-7556-4330-B184-6265333718ED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ch_4-PrototypeDesignPattern", "Ch_4-PrototypeDesignPattern\Ch_4-PrototypeDesignPattern.csproj", "{3EB399C6-9D3D-48C0-8293-C68392F81B8D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "TemplateDesignPattern", "TemplateDesignPattern", "{1FF8F1A7-A059-44AA-8A81-3BB72668BD4C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Chains0fReponsiablity", "Chains0fReponsiablity", "{210C38C7-0F36-4A4B-8666-28F2DB07C0C9}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -20,6 +28,10 @@ Global
 		{E3BBF30E-31C5-494A-9D74-A8D5A5E574AC} = {D2433AA2-12DE-4495-A293-0B5C215E68DA}
 		{3B8C3A21-A5A7-408F-9515-353C74CE6B38} = {D2433AA2-12DE-4495-A293-0B5C215E68DA}
 		{5657B040-751E-4DE6-BE7A-BF099CB33DC6} = {D2433AA2-12DE-4495-A293-0B5C215E68DA}
+		{AF99AB08-7556-4330-B184-6265333718ED} = {1632BAA4-DD2F-452E-ABCC-3C0D58B3AD64}
+		{3EB399C6-9D3D-48C0-8293-C68392F81B8D} = {AF99AB08-7556-4330-B184-6265333718ED}
+		{1FF8F1A7-A059-44AA-8A81-3BB72668BD4C} = {1632BAA4-DD2F-452E-ABCC-3C0D58B3AD64}
+		{210C38C7-0F36-4A4B-8666-28F2DB07C0C9} = {1632BAA4-DD2F-452E-ABCC-3C0D58B3AD64}
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{E3BBF30E-31C5-494A-9D74-A8D5A5E574AC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
@@ -34,5 +46,9 @@ Global
 		{5657B040-751E-4DE6-BE7A-BF099CB33DC6}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5657B040-751E-4DE6-BE7A-BF099CB33DC6}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5657B040-751E-4DE6-BE7A-BF099CB33DC6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3EB399C6-9D3D-48C0-8293-C68392F81B8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3EB399C6-9D3D-48C0-8293-C68392F81B8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3EB399C6-9D3D-48C0-8293-C68392F81B8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3EB399C6-9D3D-48C0-8293-C68392F81B8D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
