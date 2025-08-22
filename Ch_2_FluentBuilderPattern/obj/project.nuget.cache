@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "543bwUlDcMI=",
+  "success": true,
+  "projectFilePath": "/Users/Shared/Projects/DotNetEssentials/Ch_2_FluentBuilderPattern/Ch_2_FluentBuilderPattern.csproj",
+  "expectedPackageFiles": [
+    "/Users/manikandan/.nuget/packages/microsoft.netcore.app.ref/9.0.5/microsoft.netcore.app.ref.9.0.5.nupkg.sha512",
+    "/Users/manikandan/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.5/microsoft.aspnetcore.app.ref.9.0.5.nupkg.sha512",
+    "/Users/manikandan/.nuget/packages/microsoft.netcore.app.host.osx-arm64/9.0.5/microsoft.netcore.app.host.osx-arm64.9.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}
