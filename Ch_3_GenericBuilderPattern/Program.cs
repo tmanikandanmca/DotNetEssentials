@@ -1,19 +1,20 @@
 ﻿using BuilderDesignPattern;
-using GenericBuilderPattern;
+
+namespace GenericBuilderPattern;
 
 internal static class Program
 {
-    private static void Main(string[] args)
+    private static void Main()
     {
    
-        var excalReport= new GenericBuilder<Report>()
+        var excelReport= new GenericBuilder<Report>()
             .Set(report => report.ReportType = "Excel")
             .Set(report => report.ReportHeader = "Excel Header")
             .Set(report => report.ReportContent = "Excel Content")
             .Set(report => report.ReportFooter = "Excel Footer")
             .Build();
         
-        excalReport.DisplayReport();
+        excelReport.DisplayReport();
  
     }
 }
